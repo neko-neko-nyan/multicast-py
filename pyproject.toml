@@ -19,14 +19,16 @@ classifiers = [
     "Typing :: Typed"
 ]
 
-[tool.flit.module]
-name = "multicast"
-
 [project.urls]
 Home = "https://gitlab.neko-dev.ru/me/multicast-py"
 Repository = "https://gitlab.neko-dev.ru/me/multicast-py"
 Issues = "https://gitlab.neko-dev.ru/me/multicast-py/-/issues"
 
+[tool.flit.module]
+name = "multicast"
+
+[tool.flit.sdist]
+exclude = [".idea/"]
 
 [[tool.pydoc-markdown.loaders]]
 type = "python"
